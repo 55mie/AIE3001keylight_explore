@@ -1,0 +1,376 @@
+{
+  "experiment": "grouped_rgbd_sensor_benchmark_v1",
+  "data_kind": [
+    "generated_sensor_stress"
+  ],
+  "sensor_model": [
+    "AstraPro-inspired low-cost structured-light noise model"
+  ],
+  "seed": 20261112,
+  "train_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "test_groups": [
+    9,
+    10,
+    11
+  ],
+  "train_samples": 360,
+  "test_samples": 120,
+  "epochs": 5,
+  "elapsed_seconds": 9.5,
+  "class_names": [
+    "no_press",
+    "key_1",
+    "key_2",
+    "key_3",
+    "key_4"
+  ],
+  "class_counts_test": {
+    "no_press": 24,
+    "key_1": 24,
+    "key_2": 24,
+    "key_3": 24,
+    "key_4": 24
+  },
+  "test_noise_mean_mm": 6.121452808380127,
+  "test_occlusion_parameter_mean": 0.7869205474853516,
+  "test_invalid_depth_rate_mean": 0.4016658663749695,
+  "metrics": [
+    {
+      "method": "Depth-Rule",
+      "accuracy": 0.2,
+      "accuracy_ci95": [
+        0.13333333333333333,
+        0.275
+      ],
+      "macro_precision": 0.04,
+      "macro_recall": 0.2,
+      "macro_f1": 0.06666666666666667
+    },
+    {
+      "method": "RGB-CNN",
+      "accuracy": 0.225,
+      "accuracy_ci95": [
+        0.15833333333333333,
+        0.3
+      ],
+      "macro_precision": 0.3494071146245059,
+      "macro_recall": 0.225,
+      "macro_f1": 0.1614600734145326,
+      "hand_action_accuracy": 0.6166666666666667,
+      "hand_action_macro_f1": 0.6742695289206918
+    },
+    {
+      "method": "Depth-CNN",
+      "accuracy": 0.2,
+      "accuracy_ci95": [
+        0.125,
+        0.2833333333333333
+      ],
+      "macro_precision": 0.16070272769301897,
+      "macro_recall": 0.2,
+      "macro_f1": 0.11676259765774892,
+      "hand_action_accuracy": 0.35,
+      "hand_action_macro_f1": 0.17500000000000002
+    },
+    {
+      "method": "RGB-D-CNN",
+      "accuracy": 0.2,
+      "accuracy_ci95": [
+        0.13333333333333333,
+        0.275
+      ],
+      "macro_precision": 0.04,
+      "macro_recall": 0.2,
+      "macro_f1": 0.06666666666666667,
+      "hand_action_accuracy": 0.35833333333333334,
+      "hand_action_macro_f1": 0.17586912065439672
+    },
+    {
+      "method": "Motion-TCN",
+      "accuracy": 0.4166666666666667,
+      "accuracy_ci95": [
+        0.325,
+        0.5083333333333333
+      ],
+      "macro_precision": 0.6830339068825911,
+      "macro_recall": 0.41666666666666663,
+      "macro_f1": 0.3647397115139051,
+      "hand_action_accuracy": 0.38333333333333336,
+      "hand_action_macro_f1": 0.24022942510337472
+    },
+    {
+      "method": "Late-Fusion",
+      "accuracy": 0.375,
+      "accuracy_ci95": [
+        0.2916666666666667,
+        0.4666666666666667
+      ],
+      "macro_precision": 0.5366501240694789,
+      "macro_recall": 0.375,
+      "macro_f1": 0.3336256684491979
+    },
+    {
+      "method": "TCN-no-velocity",
+      "accuracy": 0.30833333333333335,
+      "accuracy_ci95": [
+        0.225,
+        0.39166666666666666
+      ],
+      "macro_precision": 0.41063291139240504,
+      "macro_recall": 0.3083333333333333,
+      "macro_f1": 0.229617615330922
+    },
+    {
+      "method": "TCN-no-hand",
+      "accuracy": 0.5,
+      "accuracy_ci95": [
+        0.4083333333333333,
+        0.5833333333333334
+      ],
+      "macro_precision": 0.45945288753799396,
+      "macro_recall": 0.5,
+      "macro_f1": 0.4535047932555189
+    }
+  ],
+  "confusion_matrix_late_fusion": [
+    [
+      6,
+      0,
+      9,
+      3,
+      6
+    ],
+    [
+      5,
+      1,
+      8,
+      0,
+      10
+    ],
+    [
+      4,
+      0,
+      19,
+      0,
+      1
+    ],
+    [
+      5,
+      0,
+      10,
+      7,
+      2
+    ],
+    [
+      6,
+      0,
+      6,
+      0,
+      12
+    ]
+  ],
+  "histories": {
+    "RGB-CNN": [
+      {
+        "epoch": 1,
+        "loss": 1.8458512624104817,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 2,
+        "loss": 1.7834976037343344,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 3,
+        "loss": 1.7188168287277221,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.5333333611488342
+      },
+      {
+        "epoch": 4,
+        "loss": 1.6788089275360107,
+        "validation_accuracy": 0.22499999403953552,
+        "hand_accuracy": 0.5666666626930237
+      },
+      {
+        "epoch": 5,
+        "loss": 1.6409191926320394,
+        "validation_accuracy": 0.22499999403953552,
+        "hand_accuracy": 0.6166666746139526
+      }
+    ],
+    "Depth-CNN": [
+      {
+        "epoch": 1,
+        "loss": 1.8801654895146689,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.38333332538604736
+      },
+      {
+        "epoch": 2,
+        "loss": 1.7879281997680665,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.4416666626930237
+      },
+      {
+        "epoch": 3,
+        "loss": 1.6996578137079874,
+        "validation_accuracy": 0.19166666269302368,
+        "hand_accuracy": 0.40833333134651184
+      },
+      {
+        "epoch": 4,
+        "loss": 1.626144560178121,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.36666667461395264
+      },
+      {
+        "epoch": 5,
+        "loss": 1.5269965251286826,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.3499999940395355
+      }
+    ],
+    "RGB-D-CNN": [
+      {
+        "epoch": 1,
+        "loss": 1.872102427482605,
+        "validation_accuracy": 0.24166665971279144,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 2,
+        "loss": 1.7899039109547934,
+        "validation_accuracy": 0.2666666805744171,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 3,
+        "loss": 1.7359409093856812,
+        "validation_accuracy": 0.2083333283662796,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 4,
+        "loss": 1.6524115721384685,
+        "validation_accuracy": 0.21666666865348816,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 5,
+        "loss": 1.572698990503947,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.3583333194255829
+      }
+    ],
+    "Motion-TCN": [
+      {
+        "epoch": 1,
+        "loss": 1.6900154908498128,
+        "validation_accuracy": 0.28333333134651184,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 2,
+        "loss": 1.1878692070643107,
+        "validation_accuracy": 0.3499999940395355,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 3,
+        "loss": 0.8207431395848592,
+        "validation_accuracy": 0.40833333134651184,
+        "hand_accuracy": 0.3583333194255829
+      },
+      {
+        "epoch": 4,
+        "loss": 0.6150193611780802,
+        "validation_accuracy": 0.4166666567325592,
+        "hand_accuracy": 0.36666667461395264
+      },
+      {
+        "epoch": 5,
+        "loss": 0.5143957376480103,
+        "validation_accuracy": 0.4166666567325592,
+        "hand_accuracy": 0.38333332538604736
+      }
+    ],
+    "TCN-no-velocity": [
+      {
+        "epoch": 1,
+        "loss": 1.6970671892166138,
+        "validation_accuracy": 0.20000000298023224,
+        "hand_accuracy": 0.13333334028720856
+      },
+      {
+        "epoch": 2,
+        "loss": 1.1941582441329956,
+        "validation_accuracy": 0.23333333432674408,
+        "hand_accuracy": 0.07500000298023224
+      },
+      {
+        "epoch": 3,
+        "loss": 0.865627912680308,
+        "validation_accuracy": 0.34166666865348816,
+        "hand_accuracy": 0.2916666567325592
+      },
+      {
+        "epoch": 4,
+        "loss": 0.6545745690663656,
+        "validation_accuracy": 0.34166666865348816,
+        "hand_accuracy": 0.3916666805744171
+      },
+      {
+        "epoch": 5,
+        "loss": 0.5299265265464783,
+        "validation_accuracy": 0.3083333373069763,
+        "hand_accuracy": 0.40833333134651184
+      }
+    ],
+    "TCN-no-hand": [
+      {
+        "epoch": 1,
+        "loss": 1.8040228525797526,
+        "validation_accuracy": 0.2083333283662796,
+        "hand_accuracy": 0.4333333373069763
+      },
+      {
+        "epoch": 2,
+        "loss": 1.3521229902903238,
+        "validation_accuracy": 0.21666666865348816,
+        "hand_accuracy": 0.4333333373069763
+      },
+      {
+        "epoch": 3,
+        "loss": 0.9604212045669556,
+        "validation_accuracy": 0.2750000059604645,
+        "hand_accuracy": 0.4416666626930237
+      },
+      {
+        "epoch": 4,
+        "loss": 0.6884235620498658,
+        "validation_accuracy": 0.49166667461395264,
+        "hand_accuracy": 0.42500001192092896
+      },
+      {
+        "epoch": 5,
+        "loss": 0.5086540102958679,
+        "validation_accuracy": 0.5,
+        "hand_accuracy": 0.4000000059604645
+      }
+    ]
+  }
+}

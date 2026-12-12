@@ -1,0 +1,47 @@
+{
+  "dataset": "sensor_test_v1.npz",
+  "data_kind": "generated_sensor_stress",
+  "sensor_model": "AstraPro-inspired low-cost structured-light noise model",
+  "samples": 480,
+  "clip_shape": [
+    8,
+    4,
+    20,
+    48
+  ],
+  "feature_shape": [
+    8,
+    28
+  ],
+  "classes": [
+    "no_press",
+    "key_1",
+    "key_2",
+    "key_3",
+    "key_4"
+  ],
+  "group_split": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "test": [
+      9,
+      10,
+      11
+    ]
+  },
+  "test_condition_means": {
+    "depth_noise_mm": 6.1215,
+    "occlusion_parameter": 0.7869,
+    "invalid_depth_ratio": 0.4017
+  },
+  "seed": 20261110
+}

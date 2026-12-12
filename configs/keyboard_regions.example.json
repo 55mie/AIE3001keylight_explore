@@ -1,0 +1,10 @@
+{
+  "image_size": [640, 480],
+  "description": "Example only. Replace polygons with the actual pixel coordinates in the camera view.",
+  "keys": [
+    {"midi_note": 60, "index": 0, "polygon": [[180, 260], [220, 258], [222, 440], [182, 442]]},
+    {"midi_note": 62, "index": 1, "polygon": [[220, 258], [260, 256], [262, 438], [222, 440]]},
+    {"midi_note": 64, "index": 2, "polygon": [[260, 256], [300, 254], [302, 436], [262, 438]]},
+    {"midi_note": 65, "index": 3, "polygon": [[300, 254], [340, 252], [342, 434], [302, 436]]}
+  ]
+}
